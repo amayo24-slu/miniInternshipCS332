@@ -1,0 +1,86 @@
+County_or_Locality,Tax_Rate_Percent,Reporting_Code,Includes_MCTD_3_8_Percent,Notes
+New York State only,4.0,0021,False,
+Albany,8.0,0181,False,
+Allegany,8.5,0221,False,
+Bronx,,,True,See New York City
+Brooklyn,,,True,See New York City
+Broome,8.0,0321,False,
+Cattaraugus - except,8.0,0481,False,
+Olean (city),8.0,0441,False,Located in Cattaraugus County
+Salamanca (city),8.0,0431,False,Located in Cattaraugus County
+Cayuga - except,8.0,0511,False,
+Auburn (city),8.0,0561,False,Located in Cayuga County
+Chautauqua,8.0,0651,False,
+Chemung,8.0,0711,False,
+Chenango - except,8.0,0861,False,
+Norwich (city),8.0,0831,False,Located in Chenango County
+Clinton,8.0,0921,False,
+Columbia,8.0,1021,False,
+Cortland,8.0,1131,False,
+Delaware,8.0,1221,False,
+Dutchess,8.125,1311,True,
+Erie,8.75,1451,False,
+Essex,8.0,1521,False,
+Franklin,8.0,1621,False,
+Fulton - except,8.0,1791,False,
+Gloversville (city),8.0,1741,False,Located in Fulton County
+Johnstown (city),8.0,1751,False,Located in Fulton County
+Genesee,8.0,1811,False,
+Greene,8.0,1911,False,
+Hamilton,8.0,2011,False,
+Herkimer,8.25,2121,False,
+Jefferson,8.0,2221,False,
+Kings (Brooklyn),,,True,See New York City
+Lewis,8.0,2321,False,
+Livingston,8.0,2411,False,
+Madison - except,8.0,2511,False,
+Oneida (city),8.0,2541,False,Located in Madison County
+Manhattan,,,True,See New York City
+Monroe,8.0,2611,False,
+Montgomery,8.0,2781,False,
+Nassau,8.625,2811,True,
+New York (Manhattan),,,True,See New York City
+New York City,8.875,8081,True,"Comprises Bronx, Kings (Brooklyn), New York (Manhattan), Queens, and Richmond (Staten Island)"
+Niagara,8.0,2911,False,
+Oneida - except,8.75,3010,False,
+Rome (city),8.75,3015,False,Located in Oneida County
+Utica (city),8.75,3018,False,Located in Oneida County
+Onondaga,8.0,3121,False,
+Ontario,7.5,3211,False,
+Orange,8.125,3321,True,
+Orleans,8.0,3481,False,
+Oswego - except,8.0,3501,False,
+Oswego (city),8.0,3561,False,Located in Oswego County
+Otsego,8.0,3621,False,
+Putnam,8.375,3731,True,
+Queens,,,True,See New York City
+Rensselaer,8.0,3881,False,
+Richmond (Staten Island),,,True,See New York City
+Rockland,8.375,3921,True,
+St. Lawrence - except,8.0,4091,False,
+Ogdensburg (city),8.0,4012,False,Located in St. Lawrence County
+Saratoga - except,7.0,4111,False,
+Saratoga Springs (city),7.0,4131,False,Located in Saratoga County
+Schenectady,8.0,4241,False,
+Schoharie,8.0,4321,False,
+Schuyler,8.0,4411,False,
+Seneca,8.0,4511,False,
+Staten Island,,,True,See New York City
+Steuben,8.0,4691,False,
+Suffolk,8.75,4711,True,
+Sullivan,8.0,4821,False,
+Tioga,8.0,4921,False,
+Tompkins - except,8.0,5081,False,
+Ithaca (city),8.0,5021,False,Located in Tompkins County
+Ulster,8.0,5111,False,
+Warren - except,7.0,5281,False,
+Glens Falls (city),7.0,5211,False,Located in Warren County
+Washington,7.0,5311,False,
+Wayne,8.0,5421,False,
+Westchester - except,8.375,5581,True,
+Mount Vernon (city),8.375,5521,True,Located in Westchester County
+New Rochelle (city),8.375,6861,True,Located in Westchester County
+White Plains (city),8.375,6513,True,Located in Westchester County
+Yonkers (city),8.875,6511,True,Located in Westchester County
+Wyoming,8.0,5621,False,
+Yates,8.0,5721,False,

@@ -1,0 +1,25 @@
+Tax_Status,Beverage_Category,Details_and_Examples
+Taxable,Fruit drinks (< 70% natural fruit juice),"Includes carbonated or non-carbonated fruit drinks containing less than 70% natural fruit juice (e.g., lemonade, cranberry juice cocktail)."
+Taxable,Alcoholic beverages,"Includes beer, cocktails, hard cider, hard lemonade, liquor, liqueur, mixed drinks, spirits, and wine."
+Taxable,"Nonalcoholic beer, spirits, and wine (< 0.5% alcohol)","Beverages containing less than 0.5% alcohol, but not completely alcohol-free (0.0%)."
+Taxable,Bottled water,"Includes plain, flavored, and vitamin waters."
+Taxable,Carbonated drinks,"Includes carbonated 70%-100% natural fruit juice (e.g., sparkling apple cider), colas, flavored sodas, root beer, ginger ale, and alcohol-free beer."
+Taxable,Flavored drinks,"Includes chocolate and strawberry Yoo-hoo®, and vanilla drinks (excludes drinks qualifying as dietary or health supplements)."
+Taxable,Cocktail mixes and other drink mixes,Products added to water or other liquids to make a taxable drink.
+Taxable,Energy and sport drinks,All energy and sport drinks.
+Taxable,Prepared hot and cold coffee or tea,"Coffee or tea sold and served in a cup or other container, with or without a lid."
+Taxable,Beverages for on-premises consumption,"Beverages intended to be consumed on the premises where sold (e.g., at a snack bar area in a food store)."
+Taxable,Hot chocolate,Prepared hot chocolate.
+Nontaxable,Dairy products,"Includes milk, chocolate milk, yogurt drinks, etc."
+Nontaxable,70%-100% non-carbonated natural fruit juice,"Includes boxes, cartons, jugs, bottles, or frozen concentrate."
+Nontaxable,Vegetable juice,"Includes cans, bottles, or cartons."
+Nontaxable,Unheated coffee products,"Caffeinated, decaffeinated, beans, grounds, instant, flavored, and specialty coffees sold in bottles or cans."
+Nontaxable,Unheated tea and tea products,"Caffeinated, decaffeinated, bagged, powdered, concentrated liquid mixes (canisters/envelopes), flavored, herbal, iced, instant, loose, or leaves, and specialty teas sold in bottles or cans."
+Nontaxable,Nondairy coffee creamers,"Liquid or dry nondairy coffee creamers sold in bottles, canisters, or packets."
+Nontaxable,Chocolate/cocoa powders and syrups,"Powders sold in boxes, envelopes, or jars, and syrups sold in squeeze bottles or cans."
+Nontaxable,Alcohol-free wine (0% alcohol),Wine containing zero percent alcohol.
+Nontaxable,Baby formula,All baby formula.
+Nontaxable,Soy milk,"Sold in cans, bottles, or cartons."
+Exempt/Special Rule,Bottle deposits,Bottle deposits are not subject to sales tax.
+Exempt/Special Rule,Exempt organizations,Not taxable if purchaser provides a properly completed Form ST-119.1.
+Exempt/Special Rule,Purchases for resale,Taxable beverages may be purchased tax-free with Form ST-120. Exempt beverages may be purchased tax-free without a certificate even if resold in a taxable manner later.
