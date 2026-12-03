@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NYJurisdictionTaxRate",
+  "description": "Schema derived from NY Publication 718 (tax_rates.csv)",
+  "type": "object",
+  "properties": {
+    "county_or_locality": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name of the NY county, city, or borough"
+    },
+    "tax_rate_percent": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Combined state and local sales tax percentage (null for NYC borough cross-references)"
+    },
+    "reporting_code": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{4}$",
+      "description": "4-digit NY Department of Taxation reporting code (e.g., '0181')"
+    },
+    "includes_mctd_3_8_percent": {
+      "type": "boolean",
+      "description": "True if the rate includes the 3/8% (0.375%) Metropolitan Commuter Transportation District tax"
+    },
+    "notes": {
+      "type": ["string", "null"],
+      "description": "Cross-references (e.g., 'See New York City') or parent county notes"
+    }
+  },
+  "required": [
+    "county_or_locality",
+    "tax_rate_percent",
+    "reporting_code",
+    "includes_mctd_3_8_percent",
+    "notes"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,404 @@
+[
+  {
+    "rule_id": "BEV-TAX-01",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Fruit drinks (< 70% natural fruit juice)",
+    "keywords": [
+      "fruit drink",
+      "lemonade",
+      "cranberry juice cocktail",
+      "fruit punch",
+      "fruit nectar",
+      "hi-c",
+      "kool-aid"
+    ],
+    "condition": "Sold as a beverage containing less than 70% natural fruit juice, whether carbonated or non-carbonated",
+    "details_and_examples": "Includes carbonated or non-carbonated fruit drinks containing less than 70% natural fruit juice (e.g., lemonade, cranberry juice cocktail, fruit punch, Hi-C, Kool-Aid).",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-02",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Alcoholic beverages",
+    "keywords": [
+      "alcohol",
+      "beer",
+      "wine",
+      "liquor",
+      "liqueur",
+      "spirits",
+      "hard cider",
+      "hard lemonade",
+      "cocktail",
+      "mixed drink"
+    ],
+    "condition": "Contains 0.5% or more alcohol by volume",
+    "details_and_examples": "Includes beer, cocktails, hard cider, hard lemonade, liquor, liqueur, mixed drinks, spirits, and wine.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-03",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Nonalcoholic beer, spirits, and wine (< 0.5% alcohol)",
+    "keywords": [
+      "nonalcoholic beer",
+      "nonalcoholic wine",
+      "nonalcoholic spirits",
+      "dealcoholized wine",
+      "near beer"
+    ],
+    "condition": "Contains less than 0.5% alcohol, but is not 0.0% alcohol-free",
+    "details_and_examples": "Beverages containing less than 0.5% alcohol, but not completely alcohol-free (0.0%). Note: 0.0% alcohol-free wine is exempt, while 0.0% alcohol-free beer is taxable as a carbonated drink.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-04",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Bottled water",
+    "keywords": [
+      "bottled water",
+      "water",
+      "spring water",
+      "distilled water",
+      "flavored water",
+      "vitamin water",
+      "smartwater",
+      "vitaminwater"
+    ],
+    "condition": "Water sold in bottles, including plain, flavored, and vitamin waters",
+    "details_and_examples": "Includes plain, flavored, and vitamin waters sold in bottles (e.g., spring water, distilled water, smartwater, vitaminwater).",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-05",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Carbonated drinks",
+    "keywords": [
+      "soda",
+      "cola",
+      "pop",
+      "carbonated",
+      "seltzer",
+      "sparkling water",
+      "mineral water",
+      "root beer",
+      "ginger ale",
+      "sparkling cider",
+      "alcohol-free beer"
+    ],
+    "condition": "Any carbonated beverage, including carbonated 70%-100% natural fruit juice and 0.0% alcohol-free beer",
+    "details_and_examples": "Includes carbonated 70%-100% natural fruit juice (e.g., sparkling apple cider), colas, flavored sodas, root beer, ginger ale, seltzer, mineral water, and 0.0% alcohol-free beer.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-06",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Flavored drinks (non-dairy / non-supplement)",
+    "keywords": [
+      "flavored drink",
+      "yoo-hoo",
+      "vanilla drink",
+      "chocolate drink",
+      "strawberry drink"
+    ],
+    "condition": "Flavored beverages that are not dairy products and do not qualify as dietary or health supplements",
+    "details_and_examples": "Includes chocolate and strawberry Yoo-hoo and vanilla drinks (excludes dairy milk and drinks qualifying as dietary or health supplements).",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-07",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Cocktail mixes and other drink mixes",
+    "keywords": [
+      "cocktail mix",
+      "drink mix",
+      "collins mixer",
+      "mio",
+      "water enhancer",
+      "powdered drink mix"
+    ],
+    "condition": "Products added to water or other liquids to make a taxable drink",
+    "details_and_examples": "Products added to water or other liquids to make a taxable drink (e.g., cocktail mixes, Collins mixer, MiO liquid water enhancer).",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-08",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Energy and sport drinks",
+    "keywords": [
+      "energy drink",
+      "sport drink",
+      "sports drink",
+      "gatorade",
+      "powerade",
+      "red bull",
+      "monster",
+      "rockstar",
+      "5-hour energy"
+    ],
+    "condition": "All energy drinks and sports drinks",
+    "details_and_examples": "All energy and sport drinks (e.g., Gatorade, Powerade, Red Bull, Monster Energy, Rockstar, 5-Hour Energy).",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-09",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Prepared hot and cold coffee or tea",
+    "keywords": [
+      "hot coffee",
+      "iced coffee cup",
+      "hot tea",
+      "iced tea cup",
+      "coffee in a cup",
+      "tea in a cup",
+      "latte",
+      "espresso",
+      "fountain drink"
+    ],
+    "condition": "Sold and served in a cup or other container, with or without a lid",
+    "details_and_examples": "Coffee or tea (hot or cold) sold and served in a cup or other container, with or without a lid.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-10",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Beverages for on-premises consumption",
+    "keywords": [
+      "on-premises",
+      "snack bar",
+      "food court",
+      "restaurant drink",
+      "dine-in beverage"
+    ],
+    "condition": "Intended to be consumed on the premises where sold",
+    "details_and_examples": "Any beverage intended to be consumed on the premises where sold (e.g., at a snack bar area or seating area in a food store).",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-TAX-11",
+    "tax_status": "Taxable",
+    "is_exempt": false,
+    "beverage_category": "Hot chocolate",
+    "keywords": [
+      "hot chocolate",
+      "hot cocoa"
+    ],
+    "condition": "Served as a prepared hot beverage",
+    "details_and_examples": "Prepared hot chocolate / hot cocoa.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-01",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "Dairy products",
+    "keywords": [
+      "milk",
+      "chocolate milk",
+      "yogurt drink",
+      "dairy",
+      "whole milk",
+      "skim milk",
+      "buttermilk"
+    ],
+    "condition": "Sold as retail dairy product (not served in a cup for on-premises consumption)",
+    "details_and_examples": "Includes milk, chocolate milk, yogurt drinks, and other dairy beverages.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-02",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "70%-100% non-carbonated natural fruit juice",
+    "keywords": [
+      "fruit juice",
+      "orange juice",
+      "apple juice",
+      "grape juice",
+      "100% juice",
+      "70% juice",
+      "juice concentrate"
+    ],
+    "condition": "Contains 70% to 100% natural fruit juice AND is non-carbonated",
+    "details_and_examples": "Includes boxes, cartons, jugs, bottles, or frozen concentrate containing 70%-100% non-carbonated natural fruit juice.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-03",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "Vegetable juice",
+    "keywords": [
+      "vegetable juice",
+      "tomato juice",
+      "v8",
+      "clamato",
+      "carrot juice",
+      "beefamato"
+    ],
+    "condition": "Sold in cans, bottles, or cartons (unheated, off-premises)",
+    "details_and_examples": "Includes vegetable juices sold in cans, bottles, or cartons (e.g., V8 Juice, tomato juice, Clamato).",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-04",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "Unheated coffee products",
+    "keywords": [
+      "coffee beans",
+      "ground coffee",
+      "instant coffee",
+      "bottled iced coffee",
+      "canned coffee",
+      "decaf coffee"
+    ],
+    "condition": "Unheated coffee beans, grounds, instant coffee, or prepackaged specialty coffees sold in bottles or cans",
+    "details_and_examples": "Includes caffeinated, decaffeinated, beans, grounds, instant, flavored, and prepackaged specialty coffees sold in bottles or cans.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-05",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "Unheated tea and tea products",
+    "keywords": [
+      "tea bags",
+      "loose tea",
+      "iced tea",
+      "bottled iced tea",
+      "canned tea",
+      "herbal tea",
+      "tea mix",
+      "arnold palmer"
+    ],
+    "condition": "Unheated bagged, loose, powdered, liquid mix, or prepackaged specialty teas sold in bottles or cans",
+    "details_and_examples": "Includes caffeinated, decaffeinated, bagged, powdered, concentrated liquid mixes in canisters/envelopes, flavored, herbal, iced, instant, loose leaves, and specialty teas in bottles or cans.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-06",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "Nondairy coffee creamers",
+    "keywords": [
+      "coffee creamer",
+      "nondairy creamer",
+      "creamer"
+    ],
+    "condition": "Liquid or dry nondairy coffee creamers sold in bottles, canisters, or packets",
+    "details_and_examples": "Liquid or dry nondairy coffee creamers sold in bottles, canisters, or packets.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-07",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "Chocolate/cocoa powders and syrups",
+    "keywords": [
+      "cocoa powder",
+      "chocolate powder",
+      "chocolate syrup",
+      "ovaltine",
+      "quik",
+      "nesquik"
+    ],
+    "condition": "Sold in boxes, envelopes, jars, squeeze bottles, or cans for home preparation",
+    "details_and_examples": "Chocolate/cocoa powders sold in boxes, envelopes, or jars, and syrups sold in squeeze bottles or cans (e.g., Ovaltine, Quik).",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-08",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "Alcohol-free wine (0.0% alcohol)",
+    "keywords": [
+      "alcohol-free wine",
+      "0.0% wine",
+      "zero alcohol wine"
+    ],
+    "condition": "Contains strictly 0.0% alcohol (not just < 0.5%) and is non-carbonated",
+    "details_and_examples": "Alcohol-free wine containing zero percent (0.0%) alcohol.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-09",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "Baby formula",
+    "keywords": [
+      "baby formula",
+      "infant formula"
+    ],
+    "condition": "All infant/baby formula products",
+    "details_and_examples": "Baby formula (liquid or powdered).",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-EXM-10",
+    "tax_status": "Nontaxable",
+    "is_exempt": true,
+    "beverage_category": "Soy milk",
+    "keywords": [
+      "soy milk",
+      "soymilk"
+    ],
+    "condition": "Sold in cans, bottles, or cartons",
+    "details_and_examples": "Soy milk sold in cans, bottles, or cartons.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-SPC-01",
+    "tax_status": "Exempt/Special Rule",
+    "is_exempt": true,
+    "beverage_category": "Bottle deposits",
+    "keywords": [
+      "bottle deposit",
+      "can deposit",
+      "crv",
+      "container deposit"
+    ],
+    "condition": "Mandatory NYS returnable container deposit charge",
+    "details_and_examples": "Bottle deposits are not subject to sales tax, even when the beverage inside is taxable.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-SPC-02",
+    "tax_status": "Exempt/Special Rule",
+    "is_exempt": true,
+    "beverage_category": "Sales to exempt organizations",
+    "keywords": [
+      "exempt organization",
+      "nonprofit",
+      "st-119.1"
+    ],
+    "condition": "Purchaser provides a properly completed Form ST-119.1",
+    "details_and_examples": "Sales of otherwise taxable beverages are exempt if the purchaser is an exempt organization providing Form ST-119.1.",
+    "source_bulletin": "TB-ST-65"
+  },
+  {
+    "rule_id": "BEV-SPC-03",
+    "tax_status": "Exempt/Special Rule",
+    "is_exempt": true,
+    "beverage_category": "SNAP / Food stamp purchases",
+    "keywords": [
+      "snap",
+      "food stamps",
+      "ebt",
+      "wic"
+    ],
+    "condition": "Eligible food/beverage items purchased with SNAP benefits (excludes alcohol and hot drinks)",
+    "details_and_examples": "Eligible beverages (such as bottled water or soda) purchased with SNAP/food stamps are exempt from sales tax under TB-ST-140.",
+    "source_bulletin": "TB-ST-65"
+  }
+]

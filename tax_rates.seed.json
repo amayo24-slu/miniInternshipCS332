@@ -1,0 +1,852 @@
+[
+  {
+    "jurisdiction": "New York State only",
+    "jurisdiction_type": "state",
+    "parent_county": null,
+    "tax_rate_percent": 4,
+    "tax_rate_decimal": 0.04,
+    "reporting_code": "0021",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Base NYS rate only"
+  },
+  {
+    "jurisdiction": "Albany",
+    "jurisdiction_type": "county",
+    "parent_county": "Albany County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0181",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Allegany",
+    "jurisdiction_type": "county",
+    "parent_county": "Allegany County",
+    "tax_rate_percent": 8.5,
+    "tax_rate_decimal": 0.085,
+    "reporting_code": "0221",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Bronx",
+    "jurisdiction_type": "borough",
+    "parent_county": "New York City",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Borough of New York City (Bronx County); uses NYC rate and reporting code"
+  },
+  {
+    "jurisdiction": "Brooklyn",
+    "jurisdiction_type": "borough",
+    "parent_county": "New York City",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Borough of New York City (Kings County); uses NYC rate and reporting code"
+  },
+  {
+    "jurisdiction": "Broome",
+    "jurisdiction_type": "county",
+    "parent_county": "Broome County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0321",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Cattaraugus - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Cattaraugus County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0481",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Olean and Salamanca cities"
+  },
+  {
+    "jurisdiction": "Olean (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Cattaraugus County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0441",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Cattaraugus County"
+  },
+  {
+    "jurisdiction": "Salamanca (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Cattaraugus County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0431",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Cattaraugus County"
+  },
+  {
+    "jurisdiction": "Cayuga - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Cayuga County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0511",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Auburn city"
+  },
+  {
+    "jurisdiction": "Auburn (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Cayuga County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0561",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Cayuga County"
+  },
+  {
+    "jurisdiction": "Chautauqua",
+    "jurisdiction_type": "county",
+    "parent_county": "Chautauqua County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0651",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Chemung",
+    "jurisdiction_type": "county",
+    "parent_county": "Chemung County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0711",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Chenango - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Chenango County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0861",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Norwich city"
+  },
+  {
+    "jurisdiction": "Norwich (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Chenango County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0831",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Chenango County"
+  },
+  {
+    "jurisdiction": "Clinton",
+    "jurisdiction_type": "county",
+    "parent_county": "Clinton County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0921",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Columbia",
+    "jurisdiction_type": "county",
+    "parent_county": "Columbia County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1021",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Cortland",
+    "jurisdiction_type": "county",
+    "parent_county": "Cortland County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1131",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Delaware",
+    "jurisdiction_type": "county",
+    "parent_county": "Delaware County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1221",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Dutchess",
+    "jurisdiction_type": "county",
+    "parent_county": "Dutchess County",
+    "tax_rate_percent": 8.125,
+    "tax_rate_decimal": 0.08125,
+    "reporting_code": "1311",
+    "includes_mctd_3_8_percent": true,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Erie",
+    "jurisdiction_type": "county",
+    "parent_county": "Erie County",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "1451",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Essex",
+    "jurisdiction_type": "county",
+    "parent_county": "Essex County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1521",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Franklin",
+    "jurisdiction_type": "county",
+    "parent_county": "Franklin County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1621",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Fulton - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Fulton County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1791",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Gloversville and Johnstown cities"
+  },
+  {
+    "jurisdiction": "Gloversville (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Fulton County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1741",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Fulton County"
+  },
+  {
+    "jurisdiction": "Johnstown (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Fulton County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1751",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Fulton County"
+  },
+  {
+    "jurisdiction": "Genesee",
+    "jurisdiction_type": "county",
+    "parent_county": "Genesee County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1811",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Greene",
+    "jurisdiction_type": "county",
+    "parent_county": "Greene County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1911",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Hamilton",
+    "jurisdiction_type": "county",
+    "parent_county": "Hamilton County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2011",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Herkimer",
+    "jurisdiction_type": "county",
+    "parent_county": "Herkimer County",
+    "tax_rate_percent": 8.25,
+    "tax_rate_decimal": 0.0825,
+    "reporting_code": "2121",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Jefferson",
+    "jurisdiction_type": "county",
+    "parent_county": "Jefferson County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2221",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Kings (Brooklyn)",
+    "jurisdiction_type": "borough",
+    "parent_county": "New York City",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "includes_mctd_3_8_percent": true,
+    "notes": "County/Borough of New York City; uses NYC rate and reporting code"
+  },
+  {
+    "jurisdiction": "Lewis",
+    "jurisdiction_type": "county",
+    "parent_county": "Lewis County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2321",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Livingston",
+    "jurisdiction_type": "county",
+    "parent_county": "Livingston County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2411",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Madison - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Madison County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2511",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Oneida city"
+  },
+  {
+    "jurisdiction": "Oneida (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Madison County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2541",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Madison County"
+  },
+  {
+    "jurisdiction": "Manhattan",
+    "jurisdiction_type": "borough",
+    "parent_county": "New York City",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Borough of New York City (New York County); uses NYC rate and reporting code"
+  },
+  {
+    "jurisdiction": "Monroe",
+    "jurisdiction_type": "county",
+    "parent_county": "Monroe County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2611",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Montgomery",
+    "jurisdiction_type": "county",
+    "parent_county": "Montgomery County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2781",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Nassau",
+    "jurisdiction_type": "county",
+    "parent_county": "Nassau County",
+    "tax_rate_percent": 8.625,
+    "tax_rate_decimal": 0.08625,
+    "reporting_code": "2811",
+    "includes_mctd_3_8_percent": true,
+    "notes": null
+  },
+  {
+    "jurisdiction": "New York (Manhattan)",
+    "jurisdiction_type": "borough",
+    "parent_county": "New York City",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "includes_mctd_3_8_percent": true,
+    "notes": "County/Borough of New York City; uses NYC rate and reporting code"
+  },
+  {
+    "jurisdiction": "New York City",
+    "jurisdiction_type": "city",
+    "parent_county": "New York City",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Comprises Bronx, Kings (Brooklyn), New York (Manhattan), Queens, and Richmond (Staten Island)"
+  },
+  {
+    "jurisdiction": "Niagara",
+    "jurisdiction_type": "county",
+    "parent_county": "Niagara County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2911",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Oneida - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Oneida County",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "3010",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Rome and Utica cities"
+  },
+  {
+    "jurisdiction": "Rome (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Oneida County",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "3015",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Oneida County"
+  },
+  {
+    "jurisdiction": "Utica (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Oneida County",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "3018",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Oneida County"
+  },
+  {
+    "jurisdiction": "Onondaga",
+    "jurisdiction_type": "county",
+    "parent_county": "Onondaga County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3121",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Ontario",
+    "jurisdiction_type": "county",
+    "parent_county": "Ontario County",
+    "tax_rate_percent": 7.5,
+    "tax_rate_decimal": 0.075,
+    "reporting_code": "3211",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Orange",
+    "jurisdiction_type": "county",
+    "parent_county": "Orange County",
+    "tax_rate_percent": 8.125,
+    "tax_rate_decimal": 0.08125,
+    "reporting_code": "3321",
+    "includes_mctd_3_8_percent": true,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Orleans",
+    "jurisdiction_type": "county",
+    "parent_county": "Orleans County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3481",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Oswego - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Oswego County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3501",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Oswego city"
+  },
+  {
+    "jurisdiction": "Oswego (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Oswego County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3561",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Oswego County"
+  },
+  {
+    "jurisdiction": "Otsego",
+    "jurisdiction_type": "county",
+    "parent_county": "Otsego County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3621",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Putnam",
+    "jurisdiction_type": "county",
+    "parent_county": "Putnam County",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "3731",
+    "includes_mctd_3_8_percent": true,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Queens",
+    "jurisdiction_type": "borough",
+    "parent_county": "New York City",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Borough of New York City (Queens County); uses NYC rate and reporting code"
+  },
+  {
+    "jurisdiction": "Rensselaer",
+    "jurisdiction_type": "county",
+    "parent_county": "Rensselaer County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3881",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Richmond (Staten Island)",
+    "jurisdiction_type": "borough",
+    "parent_county": "New York City",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "includes_mctd_3_8_percent": true,
+    "notes": "County/Borough of New York City; uses NYC rate and reporting code"
+  },
+  {
+    "jurisdiction": "Rockland",
+    "jurisdiction_type": "county",
+    "parent_county": "Rockland County",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "3921",
+    "includes_mctd_3_8_percent": true,
+    "notes": null
+  },
+  {
+    "jurisdiction": "St. Lawrence - except",
+    "jurisdiction_type": "county",
+    "parent_county": "St. Lawrence County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4091",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Ogdensburg city"
+  },
+  {
+    "jurisdiction": "Ogdensburg (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "St. Lawrence County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4012",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in St. Lawrence County"
+  },
+  {
+    "jurisdiction": "Saratoga - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Saratoga County",
+    "tax_rate_percent": 7,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "4111",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Saratoga Springs city"
+  },
+  {
+    "jurisdiction": "Saratoga Springs (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Saratoga County",
+    "tax_rate_percent": 7,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "4131",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Saratoga County"
+  },
+  {
+    "jurisdiction": "Schenectady",
+    "jurisdiction_type": "county",
+    "parent_county": "Schenectady County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4241",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Schoharie",
+    "jurisdiction_type": "county",
+    "parent_county": "Schoharie County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4321",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Schuyler",
+    "jurisdiction_type": "county",
+    "parent_county": "Schuyler County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4411",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Seneca",
+    "jurisdiction_type": "county",
+    "parent_county": "Seneca County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4511",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Staten Island",
+    "jurisdiction_type": "borough",
+    "parent_county": "New York City",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Borough of New York City (Richmond County); uses NYC rate and reporting code"
+  },
+  {
+    "jurisdiction": "Steuben",
+    "jurisdiction_type": "county",
+    "parent_county": "Steuben County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4691",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Suffolk",
+    "jurisdiction_type": "county",
+    "parent_county": "Suffolk County",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "4711",
+    "includes_mctd_3_8_percent": true,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Sullivan",
+    "jurisdiction_type": "county",
+    "parent_county": "Sullivan County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4821",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Tioga",
+    "jurisdiction_type": "county",
+    "parent_county": "Tioga County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4921",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Tompkins - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Tompkins County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5081",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Ithaca city"
+  },
+  {
+    "jurisdiction": "Ithaca (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Tompkins County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5021",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Tompkins County"
+  },
+  {
+    "jurisdiction": "Ulster",
+    "jurisdiction_type": "county",
+    "parent_county": "Ulster County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5111",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Warren - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Warren County",
+    "tax_rate_percent": 7,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "5281",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Applies outside Glens Falls city"
+  },
+  {
+    "jurisdiction": "Glens Falls (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Warren County",
+    "tax_rate_percent": 7,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "5211",
+    "includes_mctd_3_8_percent": false,
+    "notes": "Located in Warren County"
+  },
+  {
+    "jurisdiction": "Washington",
+    "jurisdiction_type": "county",
+    "parent_county": "Washington County",
+    "tax_rate_percent": 7,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "5311",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Wayne",
+    "jurisdiction_type": "county",
+    "parent_county": "Wayne County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5421",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Westchester - except",
+    "jurisdiction_type": "county",
+    "parent_county": "Westchester County",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "5581",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Applies outside Mount Vernon, New Rochelle, White Plains, and Yonkers cities"
+  },
+  {
+    "jurisdiction": "Mount Vernon (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Westchester County",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "5521",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Located in Westchester County"
+  },
+  {
+    "jurisdiction": "New Rochelle (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Westchester County",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "6861",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Located in Westchester County"
+  },
+  {
+    "jurisdiction": "White Plains (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Westchester County",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "6513",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Located in Westchester County"
+  },
+  {
+    "jurisdiction": "Yonkers (city)",
+    "jurisdiction_type": "city",
+    "parent_county": "Westchester County",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "6511",
+    "includes_mctd_3_8_percent": true,
+    "notes": "Located in Westchester County"
+  },
+  {
+    "jurisdiction": "Wyoming",
+    "jurisdiction_type": "county",
+    "parent_county": "Wyoming County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5621",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  },
+  {
+    "jurisdiction": "Yates",
+    "jurisdiction_type": "county",
+    "parent_county": "Yates County",
+    "tax_rate_percent": 8,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5721",
+    "includes_mctd_3_8_percent": false,
+    "notes": null
+  }
+]

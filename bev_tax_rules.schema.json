@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NYBeverageTaxRule",
+  "description": "Schema derived from NY Tax Bulletin TB-ST-65 (ny_beverage_tax_rules_clean.csv)",
+  "type": "object",
+  "properties": {
+    "rule_id": {
+      "type": "string",
+      "pattern": "^BEV-(TAX|EXM|SPC)-[0-9]{2}$",
+      "description": "Unique identifier for the tax rule (e.g., 'BEV-TAX-04')"
+    },
+    "tax_status": {
+      "type": "string",
+      "enum": ["Taxable", "Nontaxable", "Exempt/Special Rule"],
+      "description": "Official taxability classification"
+    },
+    "is_exempt": {
+      "type": "boolean",
+      "description": "True if exempt from NY sales tax; false if taxable"
+    },
+    "beverage_category": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Beverage category defined in NY Tax Bulletin TB-ST-65"
+    },
+    "keywords": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "description": "Searchable beverage terms and brand examples for product lookups"
+    },
+    "condition": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Specific condition required for this tax status to apply"
+    },
+    "details_and_examples": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Full explanation and concrete product examples"
+    },
+    "source_bulletin": {
+      "type": "string",
+      "const": "TB-ST-65",
+      "description": "Official NY Tax Bulletin reference code"
+    }
+  },
+  "required": [
+    "rule_id",
+    "tax_status",
+    "is_exempt",
+    "beverage_category",
+    "keywords",
+    "condition",
+    "details_and_examples",
+    "source_bulletin"
+  ],
+  "additionalProperties": false
+}
