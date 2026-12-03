@@ -1,0 +1,87 @@
+jurisdiction,jurisdiction_type,parent_county,tax_rate_percent,tax_rate_decimal,reporting_code,includes_mctd_3_8_percent,notes
+New York State only,state,,4.0,0.04,0021,False,Base NYS rate only
+Albany,county,Albany County,8.0,0.08,0181,False,
+Allegany,county,Allegany County,8.5,0.085,0221,False,
+Bronx,borough,New York City,8.875,0.08875,8081,True,Borough of New York City (Bronx County); uses NYC rate and reporting code
+Brooklyn,borough,New York City,8.875,0.08875,8081,True,Borough of New York City (Kings County); uses NYC rate and reporting code
+Broome,county,Broome County,8.0,0.08,0321,False,
+Cattaraugus - except,county,Cattaraugus County,8.0,0.08,0481,False,Applies outside Olean and Salamanca cities
+Olean (city),city,Cattaraugus County,8.0,0.08,0441,False,Located in Cattaraugus County
+Salamanca (city),city,Cattaraugus County,8.0,0.08,0431,False,Located in Cattaraugus County
+Cayuga - except,county,Cayuga County,8.0,0.08,0511,False,Applies outside Auburn city
+Auburn (city),city,Cayuga County,8.0,0.08,0561,False,Located in Cayuga County
+Chautauqua,county,Chautauqua County,8.0,0.08,0651,False,
+Chemung,county,Chemung County,8.0,0.08,0711,False,
+Chenango - except,county,Chenango County,8.0,0.08,0861,False,Applies outside Norwich city
+Norwich (city),city,Chenango County,8.0,0.08,0831,False,Located in Chenango County
+Clinton,county,Clinton County,8.0,0.08,0921,False,
+Columbia,county,Columbia County,8.0,0.08,1021,False,
+Cortland,county,Cortland County,8.0,0.08,1131,False,
+Delaware,county,Delaware County,8.0,0.08,1221,False,
+Dutchess,county,Dutchess County,8.125,0.08125,1311,True,
+Erie,county,Erie County,8.75,0.0875,1451,False,
+Essex,county,Essex County,8.0,0.08,1521,False,
+Franklin,county,Franklin County,8.0,0.08,1621,False,
+Fulton - except,county,Fulton County,8.0,0.08,1791,False,Applies outside Gloversville and Johnstown cities
+Gloversville (city),city,Fulton County,8.0,0.08,1741,False,Located in Fulton County
+Johnstown (city),city,Fulton County,8.0,0.08,1751,False,Located in Fulton County
+Genesee,county,Genesee County,8.0,0.08,1811,False,
+Greene,county,Greene County,8.0,0.08,1911,False,
+Hamilton,county,Hamilton County,8.0,0.08,2011,False,
+Herkimer,county,Herkimer County,8.25,0.0825,2121,False,
+Jefferson,county,Jefferson County,8.0,0.08,2221,False,
+Kings (Brooklyn),borough,New York City,8.875,0.08875,8081,True,County/Borough of New York City; uses NYC rate and reporting code
+Lewis,county,Lewis County,8.0,0.08,2321,False,
+Livingston,county,Livingston County,8.0,0.08,2411,False,
+Madison - except,county,Madison County,8.0,0.08,2511,False,Applies outside Oneida city
+Oneida (city),city,Madison County,8.0,0.08,2541,False,Located in Madison County
+Manhattan,borough,New York City,8.875,0.08875,8081,True,Borough of New York City (New York County); uses NYC rate and reporting code
+Monroe,county,Monroe County,8.0,0.08,2611,False,
+Montgomery,county,Montgomery County,8.0,0.08,2781,False,
+Nassau,county,Nassau County,8.625,0.08625,2811,True,
+New York (Manhattan),borough,New York City,8.875,0.08875,8081,True,County/Borough of New York City; uses NYC rate and reporting code
+New York City,city,New York City,8.875,0.08875,8081,True,"Comprises Bronx, Kings (Brooklyn), New York (Manhattan), Queens, and Richmond (Staten Island)"
+Niagara,county,Niagara County,8.0,0.08,2911,False,
+Oneida - except,county,Oneida County,8.75,0.0875,3010,False,Applies outside Rome and Utica cities
+Rome (city),city,Oneida County,8.75,0.0875,3015,False,Located in Oneida County
+Utica (city),city,Oneida County,8.75,0.0875,3018,False,Located in Oneida County
+Onondaga,county,Onondaga County,8.0,0.08,3121,False,
+Ontario,county,Ontario County,7.5,0.075,3211,False,
+Orange,county,Orange County,8.125,0.08125,3321,True,
+Orleans,county,Orleans County,8.0,0.08,3481,False,
+Oswego - except,county,Oswego County,8.0,0.08,3501,False,Applies outside Oswego city
+Oswego (city),city,Oswego County,8.0,0.08,3561,False,Located in Oswego County
+Otsego,county,Otsego County,8.0,0.08,3621,False,
+Putnam,county,Putnam County,8.375,0.08375,3731,True,
+Queens,borough,New York City,8.875,0.08875,8081,True,Borough of New York City (Queens County); uses NYC rate and reporting code
+Rensselaer,county,Rensselaer County,8.0,0.08,3881,False,
+Richmond (Staten Island),borough,New York City,8.875,0.08875,8081,True,County/Borough of New York City; uses NYC rate and reporting code
+Rockland,county,Rockland County,8.375,0.08375,3921,True,
+St. Lawrence - except,county,St. Lawrence County,8.0,0.08,4091,False,Applies outside Ogdensburg city
+Ogdensburg (city),city,St. Lawrence County,8.0,0.08,4012,False,Located in St. Lawrence County
+Saratoga - except,county,Saratoga County,7.0,0.07,4111,False,Applies outside Saratoga Springs city
+Saratoga Springs (city),city,Saratoga County,7.0,0.07,4131,False,Located in Saratoga County
+Schenectady,county,Schenectady County,8.0,0.08,4241,False,
+Schoharie,county,Schoharie County,8.0,0.08,4321,False,
+Schuyler,county,Schuyler County,8.0,0.08,4411,False,
+Seneca,county,Seneca County,8.0,0.08,4511,False,
+Staten Island,borough,New York City,8.875,0.08875,8081,True,Borough of New York City (Richmond County); uses NYC rate and reporting code
+Steuben,county,Steuben County,8.0,0.08,4691,False,
+Suffolk,county,Suffolk County,8.75,0.0875,4711,True,
+Sullivan,county,Sullivan County,8.0,0.08,4821,False,
+Tioga,county,Tioga County,8.0,0.08,4921,False,
+Tompkins - except,county,Tompkins County,8.0,0.08,5081,False,Applies outside Ithaca city
+Ithaca (city),city,Tompkins County,8.0,0.08,5021,False,Located in Tompkins County
+Ulster,county,Ulster County,8.0,0.08,5111,False,
+Warren - except,county,Warren County,7.0,0.07,5281,False,Applies outside Glens Falls city
+Glens Falls (city),city,Warren County,7.0,0.07,5211,False,Located in Warren County
+Washington,county,Washington County,7.0,0.07,5311,False,
+Wayne,county,Wayne County,8.0,0.08,5421,False,
+Westchester - except,county,Westchester County,8.375,0.08375,5581,True,"Applies outside Mount Vernon, New Rochelle, White Plains, and Yonkers cities"
+Mount Vernon (city),city,Westchester County,8.375,0.08375,5521,True,Located in Westchester County
+New Rochelle (city),city,Westchester County,8.375,0.08375,6861,True,Located in Westchester County
+White Plains (city),city,Westchester County,8.375,0.08375,6513,True,Located in Westchester County
+Yonkers (city),city,Westchester County,8.875,0.08875,6511,True,Located in Westchester County
+Wyoming,county,Wyoming County,8.0,0.08,5621,False,
+Yates,county,Yates County,8.0,0.08,5721,False,
+
