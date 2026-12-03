@@ -1,22 +1,38 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "NYJurisdictionTaxRate",
-  "description": "Schema derived from NY Publication 718 (tax_rates.csv)",
+  "description": "Schema derived from NY Publication 718 (tax_rates.seed.json)",
   "type": "object",
   "properties": {
-    "county_or_locality": {
+    "jurisdiction": {
       "type": "string",
       "minLength": 1,
-      "description": "Name of the NY county, city, or borough"
+      "description": "Name of the NY state, county, city, or borough jurisdiction"
+    },
+    "jurisdiction_type": {
+      "type": "string",
+      "enum": ["state", "county", "city", "borough"],
+      "description": "Classification of the jurisdiction level"
+    },
+    "parent_county": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "description": "Parent county or municipality name (null for 'New York State only')"
     },
     "tax_rate_percent": {
-      "type": ["number", "null"],
+      "type": "number",
       "minimum": 0,
       "maximum": 100,
-      "description": "Combined state and local sales tax percentage (null for NYC borough cross-references)"
+      "description": "Combined state and local sales tax percentage (e.g., 8.875)"
+    },
+    "tax_rate_decimal": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Decimal equivalent of the tax rate for direct multiplication (e.g., 0.08875)"
     },
     "reporting_code": {
-      "type": ["string", "null"],
+      "type": "string",
       "pattern": "^[0-9]{4}$",
       "description": "4-digit NY Department of Taxation reporting code (e.g., '0181')"
     },
@@ -26,12 +42,15 @@
     },
     "notes": {
       "type": ["string", "null"],
-      "description": "Cross-references (e.g., 'See New York City') or parent county notes"
+      "description": "Cross-references (e.g., borough parent notes) or city exclusion details"
     }
   },
   "required": [
-    "county_or_locality",
+    "jurisdiction",
+    "jurisdiction_type",
+    "parent_county",
     "tax_rate_percent",
+    "tax_rate_decimal",
     "reporting_code",
     "includes_mctd_3_8_percent",
     "notes"
